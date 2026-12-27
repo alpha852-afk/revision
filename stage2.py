@@ -1,1 +1,1 @@
-print("humlog sikh rhe ha")
+print("humlog sikh rhe ha then will be practicing")
